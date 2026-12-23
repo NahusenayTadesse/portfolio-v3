@@ -19,6 +19,7 @@
 		{ id: 'frontend', label: 'Frontend' },
 		{ id: 'backend', label: 'Backend' },
 		{ id: 'database', label: 'Data' },
+		{ id: 'mobile', label: 'Mobile' },
 		{ id: 'deployment', label: 'Deployment' }
 	];
 
